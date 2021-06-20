@@ -1,6 +1,6 @@
-Welcome to the spreadsheet-to-cpplib wiki!
+# spreadsheet-to-cpplib options 
 
-### --test=Hello world
+### **--test**
 ```
 $ python.exe run.py --test=Hello world
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
